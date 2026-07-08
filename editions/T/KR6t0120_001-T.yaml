@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6t0120/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 奏進法語御往生安心定御心研給候承候付一端申參候常念佛申候念佛力往生心得背事候念佛往生別者樣候猶煩心得候唯樣候南無阿彌陀佛稱即往生候南無申佛頼心心彼佛光中攝取捨給迎給佛阿彌陀稱加樣頼我等心救佛覺一候南無阿彌陀佛佛心得候南無阿彌陀佛申佛正覺即我等往生御心得候候加樣御心得候疑御心候御手數珠御口聲御忘念佛候候御氣候時念佛功勵給候候正身上正教申候
+  hash: sha256:7a5c9b2a91b3084ebc76f8763ec1af28abe69f15efda53872642046f5cfec81d
+  markers:
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6t0120_T_001-0279b16.h.1, level: 2, head_text: 奏進法語}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6t0120_T_001-0279b16.h.1}
+  - {type: 'tls:div-end', offset: 169, content: '', id: KR6t0120_T_001-0279b16.h.1}
+metadata:
+  title: 奏進法語
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0120.xml
+hash: sha256:5b32f7014d8690f55b2d6151162238d2d91d486c37ca3325960fce2d003901e2

@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0120/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0120/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0120_001-T.yaml, hash: 'sha256:5b32f7014d8690f55b2d6151162238d2d91d486c37ca3325960fce2d003901e2'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0120_001-T.markers.yaml, hash: 'sha256:344e101befb7a18c19ebb99c8455fe55b01d12859d85b498e92c8275f7b72e74'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 169
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0120_T_001-0279b16.h.1
+    span:
+    - body
+    - 0
+    - 169
+  label: 奏進法語
+  type: section
+  level: 2
+metadata:
+  title: 奏進法語
+  identifiers:
+    krp: KR6t0120
+    canon: T
+    vol: '77'
+    'no': '2420'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0120.xml
+  edition:
+    short: T
+hash: sha256:57d33e56f0d6259f844375ab771be148c078d043d4a6fb7f97b5ebf9981ca25b
